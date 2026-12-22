@@ -14,7 +14,7 @@ header>a{margin-right:auto}header img{width:184px;margin-left:-6px}
 nav{display:flex;flex-wrap:wrap;gap:0 clamp(12px,2.6vw,38px)}
 nav a{text-decoration:none;padding:10px 0}nav a[aria-current]{text-decoration:underline;text-underline-offset:.4em}
 .hero{position:relative;background:#0d1a2b;color:#fff;height:clamp(660px,60vw,880px);display:flex;flex-direction:column;justify-content:space-between}
-.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:38% 50%}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.6s}.hero>img.on{opacity:1}.cap{display:flex;align-items:center;gap:14px}.pausa{width:44px;height:44px;border:0;padding:0;background:none;color:inherit;cursor:pointer}.pausa:before{content:'';display:block;margin:auto;width:12px;height:14px;background:currentColor;clip-path:polygon(0 0,100% 50%,0 100%)}.pausa.on:before{clip-path:none;background:linear-gradient(90deg,currentColor 33%,transparent 33% 67%,currentColor 67%)}@media(prefers-reduced-motion:reduce){.hero>img{transition:none}}
 .hero:before{content:'';position:absolute;inset:0;z-index:1;background:linear-gradient(to top,rgba(8,14,8,.78),transparent 52%),linear-gradient(rgba(8,14,20,.82),rgba(8,14,20,.6) 12%,transparent 34%)}
 .hero>*:not(img){position:relative;z-index:2}.hero a:hover{color:#cfe39a}
 .ht{padding:0 var(--g) clamp(24px,3vw,40px);display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px 40px}
