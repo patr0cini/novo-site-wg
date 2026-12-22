@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Orçamento para Jardim: Construção e Manutenção | WeGarden</title>
+<meta name="description" content="Peça o seu orçamento para jardim, seja construção ou manutenção. Envie fotos e a área do espaço e enviamos uma proposta à medida.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="../img/favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../estilo.css">
+</head>
+<body>
+<header><a href="../index.html"><img src="../img/2023-04-logo-wg.webp" alt="WeGarden" width="1800" height="477"></a><nav aria-label="Principal"><a href="../portfolio/index.html">Projetos</a><a href="../os-nossos-servicos/index.html">Serviços</a><a href="../sobre-nos/index.html">Sobre nós</a><a href="../contactos/index.html">Contacto</a><a href="../en/budget-request/index.html" lang="en" hreflang="en">EN</a></nav></header><main><div class="top"><h1>Pedir orçamento</h1><p class=lead>Preencha o formulário abaixo para pedir um orçamento para jardim, seja para construção, recuperação ou manutenção. Quanto mais informação nos der, mais rigorosa será a proposta: indique a morada, a área aproximada do espaço e, se possível, envie algumas fotografias. A nossa equipa analisa o pedido e contacta-o com uma proposta adaptada ao seu jardim.</p></div><div class="b"><form id="orc" data-msg="Este formulário ainda não está ligado. Escreva para info@wegarden.pt ou ligue 261 968 084." style="max-width:960px"><label for="nome">Nome<input id="nome" name="nome" type="text" autocomplete="name"></label><label for="email">Email<input id="email" name="email" type="email" autocomplete="email"></label><label for="telefone">Telefone<input id="telefone" name="telefone" type="tel" autocomplete="tel"></label><label for="morada">Morada<input id="morada" name="morada" type="text" autocomplete="street-address"></label><label for="localidade">Localidade<input id="localidade" name="localidade" type="text" autocomplete="address-level2"></label><label for="cp">Código postal<input id="cp" name="cp" type="text" autocomplete="postal-code"></label><label for="area">Tamanho do espaço (m²)<input id="area" name="area" type="text" autocomplete="off"></label><label for="servico">O que precisa<select id="servico" name="servico"><option>Manutenção</option><option>Construção</option><option>Recuperação</option><option>Projeto</option></select></label><label for="fotos" class="z">Fotografias do espaço<input id="fotos" name="fotos" type="file" accept="image/*" multiple></label><label for="info" class="z">Informações adicionais (opcional)<textarea id="info" name="info" rows="4"></textarea></label><button class="bt">Enviar pedido</button><p id="ok" class="z" role="status"></p></form></div></main><div class="k"><footer style=margin-top:0;border:0><span>Rua da Cascalheira, nº 2, 2665-005 Azueira</span><span><a href="../politica-privacidade/index.html">Política de privacidade</a></span></footer></div>
+<script>document.getElementById("orc").addEventListener("submit",function(ev){ev.preventDefault();document.getElementById("ok").textContent=this.dataset.msg})</script></body>
+</html>
