@@ -59,3 +59,10 @@ form .bt{background:#141614;color:#fff;justify-self:start;margin:0}form .bt:hove
 .duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:28px var(--g);align-items:center}.duo img{width:100%;aspect-ratio:3/2;object-fit:cover}
 .tres{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:28px var(--g);margin:clamp(40px,5vw,72px) 0;padding-top:28px;border-top:1px solid var(--l)}.tres h2,.eq h3{font-size:clamp(20px,1.8vw,25px);line-height:1.25;letter-spacing:-.01em}.tres p{margin-top:10px}
 .eq{align-items:stretch;margin-bottom:clamp(40px,5vw,72px)}.eq>img{height:100%;min-height:280px;aspect-ratio:auto;object-position:78% 50%}.eq>div{display:flex;flex-direction:column}.eq h3{margin-top:18px}.eq p{margin:8px 0 28px}.eq>div>img{margin-top:auto;aspect-ratio:16/9}
+.oc{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.srv{position:relative;border-bottom:1px solid var(--l)}.srv details{border-top:1px solid var(--l)}
+.srv summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:18px 0;color:var(--m);transition:color .25s}.srv summary::-webkit-details-marker{display:none}
+.srv summary:hover,.srv [open]>summary{color:var(--t)}.srv summary:after{content:'';flex:none;width:20px;height:20px;background:linear-gradient(currentColor,currentColor) center/100% 2px no-repeat,linear-gradient(currentColor,currentColor) center/2px 100% no-repeat;transition:rotate .3s}.srv [open]>summary:after{rotate:180deg;background-size:100% 2px,0 0}
+.sx{padding:0 0 26px;max-width:32em}.sx .go{margin-top:8px}.srv img{width:100%;aspect-ratio:3/2;object-fit:cover;margin-bottom:28px}
+@media(min-width:861px){.srv{padding-right:calc(56% + var(--g));min-height:clamp(560px,50vw,740px);border:0}.srv details:first-child{border-top:0}.srv details:first-child summary{padding-top:0}.srv img{position:absolute;top:0;right:0;width:56%;height:100%;aspect-ratio:auto;margin:0}}
+@media(prefers-reduced-motion:no-preference){.srv [open] img,.srv [open] .sx{animation:surge .6s ease-out}@keyframes surge{from{opacity:0}}}
