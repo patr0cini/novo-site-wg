@@ -66,3 +66,6 @@ form .bt{background:#141614;color:#fff;justify-self:start;margin:0}form .bt:hove
 .sx{padding:0 0 26px;max-width:32em}.sx .go{margin-top:8px}.srv img{width:100%;aspect-ratio:3/2;object-fit:cover;margin-bottom:28px}
 @media(min-width:861px){.srv{padding-right:calc(56% + var(--g));min-height:clamp(560px,50vw,740px);border:0}.srv details:first-child{border-top:0}.srv details:first-child summary{padding-top:0}.srv img{position:absolute;top:0;right:0;width:56%;height:100%;aspect-ratio:auto;margin:0}}
 @media(prefers-reduced-motion:no-preference){.srv [open] img,.srv [open] .sx{animation:surge .6s ease-out}@keyframes surge{from{opacity:0}}}
+.sp{margin-bottom:clamp(40px,5vw,72px)}.duo .t h2+*{margin-top:18px}.cols ul{columns:2 240px;column-gap:40px}.cols li{break-inside:avoid}.b>.tres:first-child{margin-top:0}
+.faixa{width:100%;height:clamp(260px,38vw,560px);object-fit:cover}
+@media(min-width:861px){.inv>img{order:-1}}
