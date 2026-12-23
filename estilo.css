@@ -139,3 +139,37 @@ header .po{margin:0;padding:13px 20px;font-size:17px}
 @media(prefers-reduced-motion:reduce){.fx{transition:none}}
 @media print{.fx{display:none}}
 main>.conv:last-child{margin-bottom:0}
+/* quanto tempo leva o jardim */
+.tmp{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:48px clamp(36px,6vw,96px);border-top:1px solid var(--l);padding:32px 0 clamp(44px,6vw,84px)}
+.tq .m{margin:10px 0 26px}.tq label{display:grid;grid-template-columns:1fr auto;font-weight:500;padding:12px 0}.tq output{font-variant-numeric:tabular-nums}
+.tq [type=range]{grid-column:1/-1;-webkit-appearance:none;appearance:none;height:44px;min-height:0;padding:0;border:0;background:none;cursor:pointer}
+.tq [type=range]::-webkit-slider-runnable-track{height:6px;background:linear-gradient(to right,#90b03e var(--p,20%),var(--l) var(--p,20%))}.tq [type=range]::-moz-range-track{height:6px;background:linear-gradient(to right,#90b03e var(--p,20%),var(--l) var(--p,20%))}
+.tq [type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;margin-top:-11px;border-radius:50%;background:var(--t);border:0}.tq [type=range]::-moz-range-thumb{width:28px;height:28px;border-radius:50%;background:var(--t);border:0}
+.tq .cx{grid-template-columns:auto 1fr;gap:14px;align-items:center;cursor:pointer}.tq .cx input{width:24px;height:24px;min-height:0;margin:0;accent-color:#58731c}
+.gr{font-weight:500;font-size:clamp(24px,2.6vw,36px);line-height:1.15;letter-spacing:-.02em;display:flex;flex-wrap:wrap;align-items:baseline;gap:0 16px;min-height:clamp(84px,9.500vw,132px)}.gr b{font-weight:500;font-size:clamp(84px,9.500vw,132px);line-height:1;letter-spacing:-.05em;font-variant-numeric:tabular-nums}.gr b:empty{display:none}
+.sab{display:grid;grid-template-columns:repeat(13,1fr);gap:8px 4px;margin:22px 0 16px;max-width:560px}.sab svg{width:100%;height:auto;overflow:visible;fill:#dde1dc;transition:fill .25s}.sab .on{fill:#90b03e}
+.hh{color:var(--m)}.tr h2{margin-top:38px}.tr h2+p{margin-top:12px}.tr .bt{background:#90b03e;margin-top:22px}.tr .bt:hover{background:#a9c95a;color:#141614}
+.tc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:26px clamp(36px,6vw,96px);border-top:1px solid var(--l);padding-top:32px}.tc ul{list-style:none;padding:0;margin:0 0 26px}.tc li{padding-bottom:22px}.tc li div{display:flex;justify-content:space-between;gap:20px}.tc b{font-weight:500}.tc .h{font-variant-numeric:tabular-nums;white-space:nowrap}.tc i{display:block;height:6px;background:#90b03e;margin:8px 0;transition:width .25s}.tc li p{color:var(--m);font-size:16px}
+@media(prefers-reduced-motion:reduce){.tc i,.sab svg{transition:none}}
+/* visão, missão e valores: a flor desabrocha, desaparece e fica o texto */
+.flores{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,265px),1fr));gap:24px clamp(16px,3vw,44px);margin:clamp(36px,4.500vw,64px) 0}
+.flor{position:relative;display:grid;align-content:start;justify-items:center;min-height:150px;text-align:center}
+.flor h2{font-size:clamp(26px,2.600vw,34px);line-height:1.15}.flor p{max-width:30ch;margin-top:10px;font-size:18px;line-height:1.45;text-wrap:balance}
+.flor button{font:inherit;letter-spacing:inherit;color:inherit;background:none;border:0;padding:0}.flor small{display:block;margin-top:6px;font-size:16px;font-weight:400;letter-spacing:0;color:var(--m)}
+.js .flor:not(.on){cursor:pointer}.js .flor:not(.on) button{cursor:pointer}.js .flor:not(.on) button:after{content:'';position:absolute;inset:0}
+.flor button:focus-visible{outline:3px solid var(--t);outline-offset:6px}
+.flor canvas{position:absolute;left:50%;top:50%;width:min(112%,440px);aspect-ratio:4/3;translate:-50% -50%;opacity:0;pointer-events:none;z-index:2;transition:opacity .7s,scale .7s}
+.js .flor:not(.on) p{position:absolute;visibility:hidden}.flor h2{transition:opacity .3s}.ve:not(.on) h2{opacity:0}.ve:not(.on) canvas{opacity:1;transition-duration:.25s}.ve.on canvas{scale:1.08}.on small{display:none}
+.js .on h2,.js .on p{animation:texto .7s .2s both}@keyframes texto{from{opacity:0;transform:translateY(8px)}}
+@media(prefers-reduced-motion:reduce){.js .on h2,.js .on p{animation:none}}
+@media(max-width:600px){.flor{min-height:146px}.flor canvas{width:min(96%,340px)}}
+html:has(.flor.abre:hover,.flor.on:hover) .fcur svg{scale:.38!important}
+/* do desenho à obra */
+.dob{padding-bottom:clamp(56px,8vw,120px)}.dob .b{padding-bottom:clamp(22px,2.500vw,36px)}.dob .b p{margin-top:12px;font-size:20px;max-width:34em}
+.do{position:relative;overflow:hidden;cursor:ew-resize;touch-action:pan-y;user-select:none;-webkit-user-select:none;height:clamp(340px,54vw,800px);background:#fff}
+.do .full{position:absolute;inset:0;height:100%;margin:0;object-position:50% 72%;pointer-events:none}.do .es{clip-path:inset(0 0 0 var(--x))}
+.do i{position:absolute;top:0;bottom:0;left:var(--x);width:3px;margin-left:-1.5px;background:#fff;pointer-events:none}
+.do i:after{content:'';position:absolute;top:50%;left:50%;width:52px;height:52px;translate:-50% -50%;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 52 52' fill='none' stroke='%23141614' stroke-width='2.500' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 18l-8 8 8 8M32 18l8 8-8 8'/%3E%3C/svg%3E")}
+.do input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;pointer-events:none}.do:has(input:focus-visible){outline:3px solid var(--t);outline-offset:3px}
+.do span{position:absolute;right:var(--g);bottom:18px;background:#fff;color:var(--t);padding:8px 14px;font-size:16px;pointer-events:none;transition:opacity .4s}.do.visto span{opacity:0}.do:not(.js) span{display:none}
+.dl{padding:18px var(--g) 0;display:flex;flex-wrap:wrap;gap:8px 28px;align-items:baseline}
