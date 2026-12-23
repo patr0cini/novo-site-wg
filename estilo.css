@@ -116,3 +116,15 @@ form .bt{background:#141614;color:#fff;justify-self:start;margin:0}form .bt:hove
 .mnt .fts{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}.mnt .fts label{margin:0;min-height:112px;display:flex;overflow:hidden}.mnt .fts span{flex:1;border-style:dashed;padding:12px;font-size:16px;line-height:1.3;display:flex;align-items:flex-end}.mnt .fts input{z-index:2}.mnt .fts img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.mnt .fts .tem span{position:relative;border:0;color:#fff;background:linear-gradient(transparent 20%,rgba(8,14,8,.8))}
 .mnt .fts input:focus-visible+span{outline-offset:-3px}.mnt progress{display:block;width:100%;height:8px;appearance:none;border:0;background:#e6e9e4;margin-bottom:12px}.mnt progress::-webkit-progress-bar{background:#e6e9e4}.mnt progress::-webkit-progress-value{background:#90b03e}.mnt progress::-moz-progress-bar{background:#90b03e}.ext .res{min-height:0}
 .mnt .med{clear:left}
+/* monte o seu jardim: passos, peças que se arrastam, noite */
+.pas{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:4px 10px;margin-bottom:22px}.pas button,.fer button{font:inherit;color:var(--m);background:none;border:0;padding:10px 0;cursor:pointer;text-align:left}.pas button{border-bottom:3px solid transparent;font-weight:500}.pas b{font-weight:500;color:#58731c}.pas button[aria-pressed=true]{color:var(--t);border-color:#90b03e}.pas button:hover,.fer button:hover{color:var(--t)}
+.fer{display:flex;flex-wrap:wrap;gap:0 26px;padding:0 14px}.fer button{text-decoration:underline;text-underline-offset:.2em}
+.novo .res{min-height:0}.novo .des{transition:background .6s}.mv{cursor:grab;touch-action:none;outline-offset:2px}.mv:hover{filter:drop-shadow(0 0 3px #fff) drop-shadow(0 0 2px #58731c)}.mv.pega{filter:drop-shadow(0 7px 5px rgba(20,22,20,.4))}
+.novo .tudo{transition:filter .6s}.novo .lz{opacity:0;transition:opacity .6s;pointer-events:none}.noite .des{background:#101a26}.noite .tudo{filter:brightness(.5) saturate(.8) hue-rotate(8deg)}.noite .lz{opacity:1}.noite .sl{fill:#e9edf2!important;opacity:1!important;r:22px!important}.noite .fer button{color:#d5dbe2}.noite .des svg{filter:none!important}
+.novo .tudo [fill="#39484c"]{transition:fill .6s}.noite .tudo polygon[fill="#39484c"]{fill:#ffdf8f}
+.novo .fl0{fill:#e3b93c}.novo .fl1{fill:#d9563f}.novo .fl2{fill:#f0ead2}.novo .fl3{fill:#c86b8e}
+.novo .cp{fill:color-mix(in srgb,var(--arv,var(--cp,#9aa886)),#fff calc((var(--n) - .84)*70%))}
+@media(max-width:760px){.novo .fer{padding:0;font-size:16px}.novo .fer button{padding:6px 0}.pas{font-size:16px;gap:4px 6px}}
+.mnt .med label span.nm{display:inline;border:0;padding:0}.mnt .med label[data-para]{display:block}
+.pas{justify-content:start;gap:4px clamp(14px,3vw,44px)}.mnt .fts span[data-alt]{display:flex}
+.novo.dentro .sl{opacity:0!important}
