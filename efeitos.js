@@ -214,4 +214,22 @@ function servicos(){
     x.addEventListener('toggle',()=>{if(x.open)d.forEach(y=>{if(y!==x)y.open=false})})});
   const c=()=>d.forEach(x=>x.querySelector('img').loading='eager');document.readyState==='complete'?c():addEventListener('load',c);
 }
-function efeitos(){for(const f of[servicos,cursor,ramo,varrer,camadas,ano,montar,existente])try{f()}catch(e){console.error(e)}}
+/* botão de orçamento que acompanha a página: só quando não há outro à vista */
+let vigia;
+function fixo(){
+  if(vigia){removeEventListener('scroll',vigia);removeEventListener('resize',vigia)}
+  const b=document.querySelector('.fx');if(!b)return vigia=null;
+  const V=[...document.querySelectorAll('header .po,.conv,.pq .bt,.k')];
+  vigia=()=>b.classList.toggle('on',!V.some(x=>{const r=x.getBoundingClientRect();return r.bottom>0&&r.top<innerHeight}));
+  addEventListener('scroll',vigia,{passive:true});addEventListener('resize',vigia);vigia();
+}
+/* os convites levam ao simulador já na opção certa */
+let aberto='';
+function abrir(){
+  document.querySelectorAll('a[href]').forEach(a=>{if(a.matches('.bt'))a.addEventListener('click',()=>{aberto=a.dataset.abre||'';try{sessionStorage.setItem('abre',aberto)}catch{}})});
+  const m=document.querySelectorAll('.modo button');if(!m.length)return;
+  let q=aberto;try{q=q||sessionStorage.getItem('abre')||'';sessionStorage.removeItem('abre')}catch{}aberto='';
+  const[t,e]=q.split(':');if(t==='ext')m[1].click();
+  if(e)document.querySelector((t==='ext'?'[name=ext-e]':'[name=mnt-e]')+'[value='+e+']')?.click();
+}
+function efeitos(){for(const f of[servicos,cursor,ramo,varrer,camadas,ano,montar,existente,fixo,abrir])try{f()}catch(e){console.error(e)}}
